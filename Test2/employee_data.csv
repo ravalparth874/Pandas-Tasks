@@ -1,0 +1,26 @@
+EmployeeID,Name,Department,Salary,Age,JoinDate,PerformanceScore,ProjectsCompleted
+101,Alice Johnson,Engineering,85000,29,2019-03-15,4.5,12
+102,Bob Smith,Marketing,62000,34,2021-06-01,3.8,7
+103,Charlie Brown,Sales,55000,26,2022-01-10,3.2,5
+104,Diana Prince,Engineering,92000,41,2017-11-20,4.8,18
+105,Evan Wright,HR,48000,28,2020-08-14,3.9,4
+106,Fiona Gallagher,Sales,58000,31,2019-09-01,4.1,9
+107,George Clark,Finance,75000,38,2018-04-12,4.0,11
+108,Hannah Abbott,Engineering,88000,30,2020-02-28,4.6,10
+109,Ian Malcolm,Marketing,64000,45,2016-05-19,3.5,14
+110,Julia Roberts,Finance,79000,33,2021-11-05,4.2,8
+111,Kevin Bacon,Sales,52000,25,2023-02-01,2.9,3
+112,Laura Croft,Engineering,96000,36,2016-08-30,4.9,21
+113,Michael Scott,HR,51000,42,2015-04-01,3.0,15
+114,Nina Nina,Finance,72000,29,2022-07-18,3.7,6
+115,Oscar Martinez,Finance,81000,39,2014-09-12,4.4,16
+116,Pam Beesly,HR,50000,30,2017-03-22,3.8,8
+117,Quinn Fabray,Marketing,61000,27,2021-04-15,3.6,5
+118,Ryan Howard,Sales,54000,28,2020-10-01,3.1,6
+119,Sarah Connor,Engineering,91000,35,2018-01-15,4.7,13
+120,Toby Flenderson,HR,49000,46,2012-06-01,2.8,12
+121,Ulysses Grant,Marketing,67000,32,2019-12-10,4.0,10
+122,Victoria Secret,Finance,77000,31,2020-05-20,4.1,7
+123,Will Byers,Sales,56000,24,2023-01-15,3.4,2
+124,Xena Warrior,Engineering,89000,37,2019-10-05,4.4,15
+125,Yusuf Pathan,Marketing,63000,30,2022-03-30,3.9,6
